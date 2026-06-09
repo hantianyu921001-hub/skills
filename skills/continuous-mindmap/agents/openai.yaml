@@ -1,0 +1,4 @@
+interface:
+  display_name: "持续脑图"
+  short_description: "从链接、文章或笔记生成 Markmap 脑图，并按稳定结构持续更新"
+  default_prompt: "读取这些资料，生成单篇脑图，并更新一个可持续维护的主题脑图。"
